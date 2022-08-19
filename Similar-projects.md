@@ -21,7 +21,11 @@ a performant, scalable exploration platform for high dimensional sparse matrices
 
 - https://github.com/ctlab/scNavigator
 
+## scREAD
 
+A single-cell and spatial RNA-seq database for Alzheimer’s Disease
+
+https://github.com/OSU-BMBL/ssread
 
 ## Single-cell integration benchmarking
 
