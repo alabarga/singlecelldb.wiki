@@ -14,9 +14,12 @@ Below we have a large collection of datasets and tools to play with:
 ## cellxgene
 
 a performant, scalable exploration platform for high dimensional sparse matrices
+
 - https://github.com/chanzuckerberg/cellxgene
 
+## scNavigator
 
+- https://github.com/ctlab/scNavigator
 
 
 
