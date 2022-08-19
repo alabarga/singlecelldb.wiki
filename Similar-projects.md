@@ -7,6 +7,15 @@ Below we have a large collection of datasets and tools to play with:
 - https://artyomovlab.wustl.edu/scn/
 
 
+## Single Cell Explorer
+
+- http://18.204.165.197/index.html
+
+## cellxgene
+
+a performant, scalable exploration platform for high dimensional sparse matrices
+- https://github.com/chanzuckerberg/cellxgene
+
 
 
 
