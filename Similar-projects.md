@@ -17,5 +17,6 @@ Single-cell integration benchmarking (scIB) is a project to assess the performan
 
 - https://theislab.github.io/scib-reproducibility/
 
+scArches is an algorithm to map to project query on the top of reference datasets and applies to different models. Here we provide a short explanation and hints on when to use which model. Our models are divided into three categories:
 
 - https://github.com/theislab/scarches
